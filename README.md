@@ -50,7 +50,7 @@ Public work, all of it open for you to read.
 I take remote contracts, fixed scope projects and ongoing mobile support, and I am open to relocation with sponsorship for the right role.
 
 - Book a call https://cal.com/aqeelahmad/intro
-- Portfolio https://aqeelahmad.dev/
+- Portfolio https://aqeelahmad.dev/?ref=github
 - LinkedIn https://www.linkedin.com/in/aqeel-ahmad-mobile-engineer
 - Email aqeelakash596@gmail.com
 - WhatsApp +92 302 3376494
